@@ -1,7 +1,6 @@
-## Title
-Sketch2CAD(Sketch To CAD)
+# Sketch2CAD(Sketch To CAD)
 
-##Final Presentaion
+## Final Presentaion
 
 [![Video Label](http://img.youtube.com/vi/HfBBoyG1f5Q/0.jpg)](https://youtu.be/HfBBoyG1f5Q?t=0s)
 
