@@ -43,8 +43,10 @@ As mentioned above, we implemented the interface as an app, but the part that co
 <br>
 <br>
 
+## Handler
 The server operates through three main handlers: communicator, interpreter, and dxfhandler
 Each process may be used independently.
+
 
 #### 1. Comunicator
 Communicator is responsible for communicating with Android apps.
