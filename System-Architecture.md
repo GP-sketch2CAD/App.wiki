@@ -71,7 +71,8 @@ When the user enters new information, the redo stack data is discarded. <br>
 The stack passes information on existing objects to the converter.
 This is to calculate a correlation with an existing object.
 
-
+### 3.Exporter
+The exporter operates only when the user presses the export button. Convert all architectural objects in the stack into json files. It also sends the converted data to the server
 
 ***
 
