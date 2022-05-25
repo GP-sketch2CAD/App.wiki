@@ -22,7 +22,7 @@ It can be advertised by an association with more than 10,000 architects (8400 ar
 In open Kakaotalk, we can promote it for free and expose it to many people.
 There is a method of increasing the number of users by promoting content that anyone who draws a drawing would be interested in.
 
-![image](https://user-images.githubusercontent.com/60349584/170218040-d86fe113-636c-480a-a335-580a5bc845b4.png)
+![image](https://user-images.githubusercontent.com/60349584/170220948-52a84105-1880-43c8-930e-6f9e815982e1.png)
 
 
 - Promote through Shorts videos
