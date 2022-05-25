@@ -7,9 +7,9 @@
 **You can create a json file according to the rules we set, or modify our code in any way you want.** <Br>
 
 <br><br>
-## How to use
+# How to use
 We will introduce two methods, one for using as an Android app and one for using only the API.
-### 0. Before start
+## 0. Before start
 Plaease install exdxf on  your computer.
 ```
 pip install exdxf
@@ -17,7 +17,7 @@ pip install exdxf
 <br>
 
 
-### 1. Use with android app
+## 1. Use with android app
 You can use this API most easily in your Android app by connecting it as a server.<br>
 We highly recommend this method.<br>
 <br>
@@ -40,13 +40,13 @@ python main.py
 Draw sketch on your android app and click export button.<br>
 Then cad file is on your computer. (API's output folder)<br>
 <br>
-### 2. Only use API
+## 2. Only use API
 If you don't use the Android app, just use the API, <br>
 you need to understand our rules and create a json file.<br>
 This method is very cumbersome.<br>
 I recommend using it when you're automating another way.<br>
 <br>
-#### Here are the rules for generating our json file:<br>
+### Here are the rules for generating our json file:<br>
 1. In the json file, the architectural element should be included in a list with key value arctObj.
 2. A nemoRoom means a rectangular room, and it should include the lower left coordinates, the upper right coordinates, and the wall thickness. It may also include a door object..
 3. A door object has a coordinate value, a degree (the door opens in the upward direction at 0 degrees), a door type (determining the left-right direction), and characteristics (width and length of the door frame, the thickness of the door, and the thickness of the frame of the door frame).
@@ -63,7 +63,7 @@ dxfHandler.drawJsonInter(jsonInterpreter)
 dxfHandler.saveDxf(SAVEPATH, FILENAME) 
 ```
 
-#### json example:
+### json example:
 ``` json
 {
     "name": "test house",
@@ -134,7 +134,7 @@ dxfHandler.saveDxf(SAVEPATH, FILENAME)
 }
 ```
 
-#### Result:
+### Result:
 ![image](https://user-images.githubusercontent.com/44011517/168933227-3556aed7-51f4-4e48-9f5b-c6517ef0063b.png)
 <br><br>
 
