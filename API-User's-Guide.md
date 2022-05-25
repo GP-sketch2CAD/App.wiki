@@ -30,6 +30,10 @@ public class Exporter {
     int port = 8080;
 ```
 Then, Execute the API's main.py file.<br>
+```python
+python main.py
+```
+
 Draw sketch on your android app and click export button.<br>
 Then cad file is on your computer. (API's output folder)<br>
 <br>
