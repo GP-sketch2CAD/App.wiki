@@ -16,7 +16,7 @@
 An association of twenty-one executives.
 It can be advertised by an association with more than 10,000 architects (8400 architect offices).
 
-![image](https://user-images.githubusercontent.com/60349584/170220729-71171883-9432-4e2c-baf9-a4afadaa0f42.png)
+![image](https://user-images.githubusercontent.com/60349584/170221626-e4560283-6145-44a4-baf6-2bb5aa649815.png)
 
 - Promote through Open KakaoTalk
 In open Kakaotalk, we can promote it for free and expose it to many people.
