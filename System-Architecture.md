@@ -67,9 +67,9 @@ The server reads the data from the json, converts it into an architectural objec
 #### 1. json
 We were able to send data in many ways, but we chose the Json format as the communication data format to open source later.
 This is because the Json file is in text format, so anyone can easily read it and use it as a data storage method in various environments.
-If you are curious about the rules for making the Json file, please refer to the API collar.
+If you are curious about the rules for making the Json file, please refer to the API wiki.
 
-#### 2. Archi object ( Architecture object)
+#### 2. Archi(Architecture) object 
 Architectural objects were developed by us to easily utilize data in code. Architectural objects are largely composed of walls, windows, pillars, and doors. All architectural objects represent straight lines in the form of lists of x and y coordinates and curves in x, y coordinates, radii, and angles.
 Coordinating architectural objects is a very cumbersome task, so we implemented it to create architectural objects with minimal input.
 
