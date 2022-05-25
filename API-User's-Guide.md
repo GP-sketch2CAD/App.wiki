@@ -40,13 +40,15 @@ python main.py
 Draw sketch on your android app and click export button.<br>
 Then cad file is on your computer. (API's output folder)<br>
 <br>
+
+
 ## 2. Only use API
 If you don't use the Android app, just use the API, <br>
 you need to understand our rules and create a json file.<br>
 This method is very cumbersome.<br>
 I recommend using it when you're automating another way.<br>
 <br>
-### Here are the rules for generating our json file:<br>
+### Rules for generating json file<br>
 1. In the json file, the architectural element should be included in a list with key value arctObj.
 2. A nemoRoom means a rectangular room, and it should include the lower left coordinates, the upper right coordinates, and the wall thickness. It may also include a door object..
 3. A door object has a coordinate value, a degree (the door opens in the upward direction at 0 degrees), a door type (determining the left-right direction), and characteristics (width and length of the door frame, the thickness of the door, and the thickness of the frame of the door frame).
@@ -54,7 +56,7 @@ I recommend using it when you're automating another way.<br>
 5. The column has lower-left coordinates and upper-right coordinates
 <br><br>
 
-### code example
+### Code example
 ``` python
 jsonInterpreter = JsonInerpreter()
 jsonInterpreter.loadJson(FILEPATH) # write your json's file path
@@ -63,7 +65,7 @@ dxfHandler.drawJsonInter(jsonInterpreter)
 dxfHandler.saveDxf(SAVEPATH, FILENAME) 
 ```
 
-### json example:
+### json example
 ``` json
 {
     "name": "test house",
@@ -134,7 +136,7 @@ dxfHandler.saveDxf(SAVEPATH, FILENAME)
 }
 ```
 
-### Result:
+### Result
 ![image](https://user-images.githubusercontent.com/44011517/168933227-3556aed7-51f4-4e48-9f5b-c6517ef0063b.png)
 <br><br>
 
