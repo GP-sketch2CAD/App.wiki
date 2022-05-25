@@ -4,10 +4,18 @@ Our system consists of an Android part and a server part. Let's first look at ho
 
 ## Overview
 <br>
-<img src="https://user-images.githubusercontent.com/44011517/170188597-122974b6-234e-4ce1-8b18-303165daca8b.png"  width="50%" height="50%"/>
+<img src="https://user-images.githubusercontent.com/44011517/170188597-122974b6-234e-4ce1-8b18-303165daca8b.png"  width="100%" height="100%"/>
 <br>
 
-Green blocks mean Android system, oragne blocks mean server system, blue blocks mean data type. <br>
+#### 🟩 Green Blocks
+Green blocks mean Android system
+
+#### 🟧 Orange Blocks
+Oragne blocks mean server system
+
+#### 🟦 Blue Blocks
+Blue blocks mean data type.
+
 #### ⚫ Black Arrows
 The black arrows show the portion of the Android app that receives a user's sketch and converts it into an architectural object. <br>
 When the user draws a sketch, the data is taken from the canvas and delivered to the manager as an array list of points. <br>
@@ -32,3 +40,26 @@ As mentioned above, we implemented the interface as an app, but the part that co
 
 
 ![image](https://user-images.githubusercontent.com/44011517/170190826-8ce53b8a-b1c9-4a2c-9c4f-956c0aa433ec.png)
+
+<br>
+<br>
+
+The server operates through three main handlers: communicator, interpreter, and dxfhandler
+Each process may be used independently.
+
+#### 1. Comunicator
+Communicator is responsible for communicating with Android apps.
+Our server is simply implemented through socket communication because it is for testing purposes.
+For commercialization, it must be developed to communicate using http.
+Currently, the server receives the Json file through tcp socket communication.
+Hand over the received file to the interpreter.
+
+#### 2. Interpreter
+The interpreter plays the most important role, turning the Json file into an architectural object.
+The json file has only coordinate and length data on the location of the wall, the location of the door, and the location of the column.
+Therefore, in order to draw doors, windows, and columns between walls, you must modify the information on the wall.
+If the walls are connected to each other, the lines of the overlapping parts should be arranged.
+It is the interpreter's role to organize information until just before the line is drawn in the cad file.
+
+#### 3. dxfHandler
+The dxf handler is responsible for converting the information organized by the interpreter into a cad file. To proceed with this process, we used a Python library called exdxf. Since exdxf only supports simple functions that can divide layers and draw lines and curves, we used it to draw doors, windows, and columns.
