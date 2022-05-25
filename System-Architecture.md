@@ -40,13 +40,9 @@ As mentioned above, we implemented the interface as an app, but the part that co
 
 ![image](https://user-images.githubusercontent.com/44011517/170190826-8ce53b8a-b1c9-4a2c-9c4f-956c0aa433ec.png)
 
-<br>
-<br>
-
 ## Handler
 The server operates through three main handlers: communicator, interpreter, and dxfhandler
 Each process may be used independently.
-
 
 #### 1. Comunicator
 Communicator is responsible for communicating with Android apps.
@@ -64,3 +60,21 @@ It is the interpreter's role to organize information until just before the line 
 
 #### 3. dxfHandler
 The dxf handler is responsible for converting the information organized by the interpreter into a cad file. To proceed with this process, we used a Python library called exdxf. Since exdxf only supports simple functions that can divide layers and draw lines and curves, we used it to draw doors, windows, and columns.
+
+## Data
+The server reads the data from the json, converts it into an architectural object, calculates it, and writes it as a dxf file.
+
+#### 1. json
+We were able to send data in many ways, but we chose the Json format as the communication data format to open source later.
+This is because the Json file is in text format, so anyone can easily read it and use it as a data storage method in various environments.
+If you are curious about the rules for making the Json file, please refer to the API collar.
+
+#### 2. Archi object ( Architecture object)
+Architectural objects were developed by us to easily utilize data in code. Architectural objects are largely composed of walls, windows, pillars, and doors. All architectural objects represent straight lines in the form of lists of x and y coordinates and curves in x, y coordinates, radii, and angles.
+Coordinating architectural objects is a very cumbersome task, so we implemented it to create architectural objects with minimal input.
+
+#### 3. dxf
+There are many different programs that can create CAD, and each program has a different data format.
+However, the dxf format is supported by most CAD programs because it is a format created to send and receive data even in different programs.
+Therefore, we chose the dxf extension, which can also be implemented on AutoCAD, which is the most used in the construction industry.
+Also, since dxf is composed of ASCII code, it can be easily modified with code.
