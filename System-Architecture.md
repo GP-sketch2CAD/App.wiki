@@ -1,8 +1,7 @@
-# System Architecture
 <br>
 Our system consists of an Android part and a server part. Let's first look at how the two parts work together and learn more about the structure of each system <br>
 
-## Overview
+# Overview
 <br>
 <img src="https://user-images.githubusercontent.com/44011517/170188597-122974b6-234e-4ce1-8b18-303165daca8b.png"  width="100%" height="100%"/>
 <br>
@@ -32,10 +31,10 @@ The generated dxf file is returned to the user.
 Let's find out the details later <bR>
 <br><br>
 
-## Android
+# Android
 We made the interface into an app because we thought it was advantageous in terms of convenience for users to access the Android app and efficiently recognizing sketches.
 
-## Server (API)
+# Server (API)
 As mentioned above, we implemented the interface as an app, but the part that converts Json into a cAD file was implemented as Python and connected to a server format. If you want to create a different type of interface, you can convert it into a cad file by implementing it only in Json format and passing it to the server. Or if you want to modify it further, please use our code.
 
 
