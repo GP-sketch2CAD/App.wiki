@@ -9,5 +9,5 @@ Each painting is stacked on a stack. First of all, all the pictures are stacked 
 #### Architecture recognition
 The system can distinguish between structures drawn by the user. When drawing a drawing, there are various things such as doors, walls, and windows. The user can distinguish the structure by drawing the door as a triangle, the wall as a square, and the window as a shaded square.
 
-#### export
+#### Export
 There is a function that converts the drawing, which is the most important function in this system, into a CAD file. When the user presses the export button, the system sends the drawn information to the server to automatically generate the CAD file. The user can receive a CAD file.
