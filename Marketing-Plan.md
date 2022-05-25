@@ -16,7 +16,7 @@
 An association of twenty-one executives.
 It can be advertised by an association with more than 10,000 architects (8400 architect offices).
 
-![image](https://user-images.githubusercontent.com/60349584/170216907-39ba6c91-1d33-44eb-9bbf-41ca9ab6350b.png)
+![image](https://user-images.githubusercontent.com/60349584/170220729-71171883-9432-4e2c-baf9-a4afadaa0f42.png)
 
 - Promote through Open KakaoTalk
 In open Kakaotalk, we can promote it for free and expose it to many people.
@@ -29,4 +29,4 @@ There is a method of increasing the number of users by promoting content that an
 We're going to produce 10 to 15 seconds of video. There is a way to expose a lot of people through shorts videos.
 Shorts videos on YouTube can be burned more easily by algorithms, resulting in higher exposure effects.
 
-![image](https://user-images.githubusercontent.com/60349584/170218875-d744b49f-092b-412f-8ae2-0ae68a29baf9.png)
+![image](https://user-images.githubusercontent.com/60349584/170220859-df1c2e2e-89ac-4d74-bf53-99efd49ed995.png)
