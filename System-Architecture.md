@@ -17,18 +17,18 @@ Oragne blocks mean server system
 Blue blocks mean data type.
 
 #### ⚫ Black Arrows
-The black arrows show the portion of the Android app that receives a user's sketch and converts it into an architectural object. <br>
-When the user draws a sketch, the data is taken from the canvas and delivered to the manager as an array list of points. <br>
+The black arrows show the portion of the Android app that receives a user's sketch and converts it into an architectural object. 
+When the user draws a sketch, the data is taken from the canvas and delivered to the manager as an array list of points. 
 The manager sends this data to the converter to recognize it as a building object and store the recognized building object in the stack. <br>
-More details will be covered in the Android system section. <br>
+More details will be covered in the Android system section. 
 
 ####  🟡Yellow Arrows 
-Yellow arrows refer to situations in progress when a user attempts to export. When the user presses the export button, the exporter converts the architectural object into a Jason file and passes it to the server. <br>
-When the server receives the json file through the communicator, it calls the interpreter and turns into an architectural object. <br>
-At this time, unnecessarily overlapping lines or objects are organized. <br>
-When the interpreter has converted all the json files into architectural objects, it calls the dxf handler. <br>
-The dxf handler receives an artifact and generates a dxf file. <br>
-The generated dxf file is returned to the user. <br>
+Yellow arrows refer to situations in progress when a user attempts to export. When the user presses the export button, the exporter converts the architectural object into a Jason file and passes it to the server. 
+When the server receives the json file through the communicator, it calls the interpreter and turns into an architectural object. 
+At this time, unnecessarily overlapping lines or objects are organized. 
+When the interpreter has converted all the json files into architectural objects, it calls the dxf handler. 
+The dxf handler receives an artifact and generates a dxf file. 
+The generated dxf file is returned to the user. 
 Let's find out the details later <bR>
 <br><br>
 
