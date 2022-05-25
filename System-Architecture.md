@@ -31,8 +31,49 @@ The generated dxf file is returned to the user.
 Let's find out the details later <bR>
 <br><br>
 
+***
+
 # Android
 We made the interface into an app because we thought it was advantageous in terms of convenience for users to access the Android app and efficiently recognizing sketches.
+![image](https://user-images.githubusercontent.com/44011517/170206918-29bf842c-cd59-4189-8878-c7e7ad44b34a.png)
+
+## Handler
+The functions performed by the Android app can be classified into a total of three categories, and each function operates organically.
+
+### 1. Canvas
+The canvas receives a sketch from a user.
+At this time, one input is divided using stroke and time.
+We classify strokes with touch up/down and fixed time, but we recommend using a learned model to advance the system.
+The canvas stores one input in a list format: x, y, touch down information.
+The stored list is analyzed through the manager.
+
+### 2. Manager
+There are so many roles that the manager plays in the app.
+The data input through the canvas should be processed using a converter and processed when the user enters undo or redo.
+
+
+#### 2.1 Converter
+The converter receives a list of point (x, y, touch down) arrays through the manager and analyzes whether it is a number, an architectural object, or an error. First, a deep learning model was used to check whether it was a number or not. <br>
+ 
+Basically, the mnist dataset was used, but there were many errors in recognition because some numbers were different from the number handwriting of Koreans. In order to secure this, errors were reduced by additionally learning team members' numerical handwriting data.
+Next, it was checked whether it was an architectural object or not if it was not a number.<br>
+ 
+We made the triangle recognize as a window, the colored square as a pillar, the square on the wall as a window, and the other square as a wall.
+This part solved the problem by using Douglas Parker algorithms and mathematical techniques without using deep learning models.
+
+#### 2.2 Stacks
+The manager uses two stacks to store data.
+The main stack stores architectural objects converted using converters.
+The redo stack temporarily stores the data removed when the user presses the undo button.
+If the user presses the redo button, the data is moved back to the main stack one by one.
+When the user enters new information, the redo stack data is discarded. <br>
+
+The stack passes information on existing objects to the converter.
+This is to calculate a correlation with an existing object.
+
+
+
+***
 
 # Server (API)
 As mentioned above, we implemented the interface as an app, but the part that converts Json into a cAD file was implemented as Python and connected to a server format. If you want to create a different type of interface, you can convert it into a cad file by implementing it only in Json format and passing it to the server. Or if you want to modify it further, please use our code.
