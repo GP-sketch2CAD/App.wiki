@@ -12,12 +12,6 @@
 ![image](https://user-images.githubusercontent.com/60349584/170214296-15db7170-fc3b-4536-b9d4-453dc2fd9bd3.png)
 
 ## Promotion Method
-- Banner advertising below of 대한건축사협회
-An association of twenty-one executives.
-It can be advertised by an association with more than 10,000 architects (8400 architect offices).
-
-![image](https://user-images.githubusercontent.com/60349584/170221626-e4560283-6145-44a4-baf6-2bb5aa649815.png)
-
 - Promote through Open KakaoTalk
 In open Kakaotalk, we can promote it for free and expose it to many people.
 There is a method of increasing the number of users by promoting content that anyone who draws a drawing would be interested in.
