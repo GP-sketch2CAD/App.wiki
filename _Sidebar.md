@@ -5,3 +5,4 @@
 * [System function](https://github.com/GP-sketch2CAD/App/wiki/System-function)
 * [API User's Guide](https://github.com/GP-sketch2CAD/App/wiki/API-User's-Guide)
 * [Marketing Plan](https://github.com/GP-sketch2CAD/App/wiki/Marketing-Plan)
+* [Number recognition](https://github.com/GP-sketch2CAD/App/wiki/Number-recognition)
