@@ -1,6 +1,8 @@
 ## Number recognition
 The numerical recognition model was made into CNN using tensorflow using the mnist dataset.
 
+![44](https://github.com/GP-sketch2CAD/App/blob/main/img/44444.png)
+
 The resulting tensorflow file was converted into a tensorflowlite file and the model was placed inside the Android studio.
 If you enter a number on Android like that, the value of the number is determined using the tensorflowlite model in it.
 
